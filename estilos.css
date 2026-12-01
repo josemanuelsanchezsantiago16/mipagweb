@@ -1,0 +1,217 @@
+/* =======================================================
+   AJUSTES GENERALES
+   ======================================================= */
+
+/* Incluye padding y borde dentro del ancho y alto calculado de cada elemento */
+* {
+  box-sizing: border-box;
+}
+
+/* Estilos base de toda la web con fondo panorámico y degradado oscuro lateral */
+body {
+  margin: 0;
+  padding: 24px 16px 48px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #eceff4;
+  background-color: #14161a;
+  background-image: linear-gradient(to right,
+      rgba(20, 22, 26, 0.5) 0%,
+      rgba(20, 22, 26, 0.94) 22%,
+      rgba(20, 22, 26, 0.94) 78%,
+      rgba(20, 22, 26, 0.5) 100%),
+    url("img/index1\ \(2\).jpg");
+  /* Cambia el nombre si tu imagen se llama distinto */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Contenedor principal centrado con ancho cómodo para lectura */
+.contenedor {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+/* =======================================================
+   ENCABEZADOS
+   ======================================================= */
+
+/* Título principal */
+h1 {
+  color: #ff6b35;
+  border-bottom: 2px solid #2c313a;
+  padding-bottom: 8px;
+  margin-top: 8px;
+}
+
+/* Subtítulos de sección */
+h2 {
+  color: #f4a261;
+  margin-top: 28px;
+}
+
+/* Subtítulos secundarios */
+h3 {
+  color: #ffd166;
+  margin-top: 22px;
+}
+
+/* =======================================================
+   MENÚ DE NAVEGACIÓN Y SEPARADORES
+   ======================================================= */
+
+/* Caja del menú de navegación */
+nav {
+  background-color: #1e2229;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #2f3542;
+  margin: 16px 0;
+  text-align: left;
+}
+
+/* Enlaces del menú */
+nav a {
+  display: inline-block;
+  color: #ff8c5a;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 12px;
+  transition: color 0.2s ease;
+}
+
+/* Efecto al pasar el ratón por los enlaces del menú */
+nav a:hover {
+  color: #ffd166;
+  text-decoration: underline;
+}
+
+/* Línea separadora horizontal */
+hr {
+  border: none;
+  border-top: 1px solid #2c313a;
+  margin: 24px 0;
+}
+
+/* =======================================================
+   LISTAS Y RESALTADOS
+   ======================================================= */
+
+/* Listas normales en formato tarjeta */
+ul {
+  background-color: #1e2229;
+  padding: 16px 16px 16px 36px;
+  border-radius: 8px;
+  border: 1px solid #2f3542;
+  margin: 14px 0;
+}
+
+/* Separación entre elementos de lista */
+li {
+  margin-bottom: 6px;
+}
+
+/* Resaltado con <mark> */
+mark {
+  background-color: #ff6b35;
+  color: #14161a;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+/* =======================================================
+   IMÁGENES, VÍDEOS Y FIGURAS
+   ======================================================= */
+
+/* Imágenes y vídeos locales adaptables */
+img,
+video {
+  display: block;
+  max-width: 100%;
+  border-radius: 8px;
+  border: 1px solid #2f3542;
+  margin: 14px 0;
+}
+
+/* Vídeos incrustados (como YouTube) en proporción 16:9 */
+iframe {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #2f3542;
+  margin: 14px 0;
+}
+
+/* Contenedor de figura */
+figure {
+  margin: 18px 0;
+}
+
+/* Pie de foto o figura */
+figcaption {
+  font-size: 0.9rem;
+  color: #b0b7c3;
+  margin-top: 6px;
+}
+
+/* =======================================================
+   TABLAS
+   ======================================================= */
+
+/* Tabla general */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1e2229;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 16px;
+}
+
+/* Celdas de cabecera y datos */
+th,
+td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #2f3542;
+}
+
+/* Cabecera de la tabla */
+th {
+  background-color: #282e38;
+  color: #ff8c5a;
+}
+
+/* Resaltado al pasar el ratón sobre una fila */
+tr:hover td {
+  background-color: #242933;
+}
+
+/* =======================================================
+   ETIQUETAS DE ELEMENTOS Y ESTADOS (MONSTRUOS.HTML)
+   ======================================================= */
+
+/* Contenedor en pastillas para elementos y estados */
+ul.lista-elementos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 16px;
+}
+
+/* Cada pastilla de elemento o estado */
+ul.lista-elementos li {
+  margin: 0;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background-color: #282e38;
+  border: 1px solid #3b4252;
+  font-weight: bold;
+}
